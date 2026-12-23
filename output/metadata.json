@@ -1,0 +1,7 @@
+{
+    "sample_rate": 44100,
+    "dtype": "float64",
+    "shape": [
+        220500
+    ]
+}
